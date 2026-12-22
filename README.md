@@ -27,5 +27,3 @@ Terms are matched exactly, including case. Every consequence term that VEP 115 c
 ```
 dx run eggd_pyTMB -iannotation_yaml=<project>:<file ID of pyTMB_vep_config_v1.0.0.yaml> ...
 ```
-
-Use the copy in the assay's reference project (DNAnexus file ID recorded on the file's Documentation Vault page), not a local copy.
